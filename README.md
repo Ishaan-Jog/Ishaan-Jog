@@ -9,10 +9,11 @@
 ---
 
 ### 🛠️ Tech Interests
+- Cyber Security
 - Artificial Intelligence
-- Python Programming
+- Programming & Software Development
 - Web Development (Frontend & Backend)
-- All things Computer Engineering!
+- All things of Computer Engineering!
 
 ---
 
