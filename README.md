@@ -1,6 +1,6 @@
 # 👋 Hi, I’m Ishaan Jog!
 
-🎓 I’m a diploma student at PCET's Pimpri Chinchwad Polytechnic, Pune
+🎓 I’m an engineering student at PCET's Pimpri Chinchwad College of Engineering, Pune.  
 💻 Stream: Computer Engineering  
 🤖 I’m passionate about AI, Python, and web technologies.  
 🚀 Currently exploring new horizons and eager to learn more about computers and tech.  
